@@ -67,7 +67,25 @@ The same payment seen in an SMS, a Google Pay alert and a statement is stored **
 | <img src="docs/screenshots/14-reports-dark.jpg" width="200"> | <img src="docs/screenshots/15-reports-cashflow-dark.jpg" width="200"> | <img src="docs/screenshots/16-reports-ca-dark.jpg" width="200"> | <img src="docs/screenshots/17-reports-503020-dark.jpg" width="200"> |
 | Earned, spent, saved and savings rate vs the same point last period | Tap any bar for that day's or week's money in and out | Overspending warnings, category jumps, subscriptions, bank fees | Needs / wants / savings check, income sources, top merchants, per-account flow, recurring payments |
 
-### 6. Light mode and settings
+### 6. Credit cards — CRED-style card hub
+| All your cards | Hidden charges & double charges |
+|:-:|:-:|
+| <img src="docs/screenshots/31-cards-dark.jpg" width="200"> | <img src="docs/screenshots/32-cards-charges-dark.jpg" width="200"> |
+| Spend this month, available limit and credit usage per card, bill due dates and the real cost of paying only the minimum | Late fees and other hidden charges pulled out automatically, plus the same merchant charging twice within minutes |
+
+### 7. Wealth — net worth, goals, a money plan and investing help
+| Net worth & goals | Your money plan | "Where should I invest?" |
+|:-:|:-:|:-:|
+| <img src="docs/screenshots/33-wealth-dark.jpg" width="200"> | <img src="docs/screenshots/34-money-plan-dark.jpg" width="200"> | <img src="docs/screenshots/35-ask-invest-dark.jpg" width="200"> |
+| Bank balances (auto) + FDs, funds, stocks, gold, PF; loans; savings goals with the monthly amount needed | Emergency-fund meter, clear-card-debt-first, insurance, SIP suggestion from your real surplus, 80C tax tracker | SIP and lump-sum calculators, emergency fund, 80C, and safe / balanced / growth options with current reference rates |
+
+### 8. Sign in, edit anything
+| Email sign-in | Edit & auto re-categorise |
+|:-:|:-:|
+| <img src="docs/screenshots/30-login-email-dark.jpg" width="200"> | <img src="docs/screenshots/36-edit-dark.jpg" width="200"> |
+| One-time code by email (no password), or Google / GitHub / Apple | Fix a name or amount and the category follows — and is remembered |
+
+### 9. Light mode and settings
 | Home | Activity | Ask | Reports | Me |
 |:-:|:-:|:-:|:-:|:-:|
 | <img src="docs/screenshots/05-home-light.jpg" width="160"> | <img src="docs/screenshots/09-activity-light.jpg" width="160"> | <img src="docs/screenshots/13-ask-answers-light.jpg" width="160"> | <img src="docs/screenshots/14-reports-light.jpg" width="160"> | <img src="docs/screenshots/18-me-dark.jpg" width="160"> |
@@ -80,10 +98,13 @@ The same payment seen in an SMS, a Google Pay alert and a statement is stored **
 - 💳 **Card bill due tomorrow** — total and minimum due
 - 🎯 **80% and 100% of a budget**
 - 🪫 **Low balance** before an auto-debit fails
+- 📏 **50/30/20 rule broken** — wants above 30% of income, or spending fast enough to miss your savings goal
+- 🔁 **Possible double charge** — same merchant, same amount, minutes apart
 
 ## Private by design
 - SMS and alerts are read **on the phone**; nothing is uploaded unless you sign in and back up
-- Cloud backups are readable only by their owner (row-level security)
+- Cloud backups are **end-to-end encrypted** on the phone (scrypt + AES-256-GCM) with a passphrase only the user knows — the server stores ciphertext only
+- Database rows are locked to their owner with row-level security; Android cloud auto-backup of app data is disabled
 - Fingerprint / Face ID lock and a one-tap **hide amounts** mode
 - Never asks for bank passwords, PINs, OTPs or card numbers
 
