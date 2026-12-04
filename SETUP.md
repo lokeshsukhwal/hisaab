@@ -41,21 +41,28 @@ When it finishes, EAS prints a link and a QR code. Open it on your phone, downlo
 
 Background sync runs about every 15 minutes, even when the app is closed. Pull down on Home to sync immediately.
 
-## 3. Turn on Google / GitHub / Apple sign-in and cloud backup (optional, free)
+## 3. Turn on sign-in and encrypted backup (one-time, ~3 minutes)
 
-Login needs a small backend. Hisaab uses **Supabase**, which is open-source and has a free tier.
+The app is already connected to the Supabase project `acuvzgxyeelzmzysbpbr`. Three dashboard steps switch everything on:
 
-1. Create a project at supabase.com.
-2. Open **SQL Editor**, paste `supabase/migrations/001_backups.sql` and click **Run**. This creates a backup table that only its owner can read.
-3. Under **Authentication → URL Configuration → Redirect URLs**, add `hisaab://auth-callback`.
-4. Under **Authentication → Providers**, enable:
-   - **Google:** create an OAuth client at console.cloud.google.com (type "Web application", redirect URI = the callback URL Supabase shows you). Paste the client ID and secret into Supabase.
-   - **GitHub:** go to github.com → Settings → Developer settings → OAuth Apps → New, with the callback URL Supabase shows you. Paste the ID and secret.
-   - **Apple:** needs a paid Apple Developer account. Follow Supabase's "Login with Apple" guide.
-5. Copy `.env.example` to `.env` and fill in the **Project URL** and **anon public key** (Settings → API).
-   - For EAS builds, also add both as project environment variables: run `eas env:create` (it asks for the name, value and environment), or use expo.dev → your project → Environment variables.
-   - For GitHub Actions, add both values as repository secrets.
-6. Rebuild (step 2). The sign-in buttons now work. Your data backs up automatically a few seconds after each change, and restores when you sign in on a new phone.
+1. **Create the backup table.** Open **SQL Editor**, paste all of `supabase/migrations/001_backups.sql` and click **Run**. The table only accepts encrypted data, and each user can reach only their own row.
+2. **Send a 6-digit code by email.** Go to **Authentication → Emails → Templates → Magic link**. Replace the body with:
+   `<h2>Your Hisaab code</h2><p>Enter this code in the app: <b>{{ .Token }}</b></p>`
+3. **Allow the app's deep link.** Under **Authentication → URL Configuration → Redirect URLs**, add `hisaab://**`.
+
+Email sign-in now works. For **Google / GitHub / Apple**, enable each one under **Authentication → Providers**:
+- **Google:** create an OAuth client at console.cloud.google.com.
+- **GitHub:** create an OAuth App at github.com → Settings → Developer settings.
+- **Apple:** needs a paid Apple Developer account.
+
+Each provider shows you the callback URL to paste. Until a provider is enabled, the app tells users to use email instead.
+
+**How data is protected**
+- Transactions are processed on the phone. Android's cloud auto-backup of app data is turned off.
+- Backups are encrypted on the phone before upload, with scrypt key derivation and AES-256-GCM, using a passphrase only the user knows. Supabase stores only ciphertext.
+- The derived key is kept in the phone's hardware-backed secure storage (Android Keystore / iOS Keychain).
+- Row-level security: each signed-in user can read and write only their own encrypted backup row.
+- Optional fingerprint / Face ID app lock and a "hide amounts" mode.
 
 ## 4. Cloud AI answers (optional)
 
