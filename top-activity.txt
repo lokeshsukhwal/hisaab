@@ -1,0 +1,1 @@
+    topResumedActivity=ActivityRecord{969528d u0 in.hisaab.app/.MainActivity t8}

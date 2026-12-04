@@ -1,0 +1,250 @@
+12-04 15:07:54.140 E/SystemServiceRegistry( 1010): android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:07:54.553 D/AndroidRuntime( 3373): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-04 15:07:54.564 I/AndroidRuntime( 3373): Using default boot image
+12-04 15:07:54.564 I/AndroidRuntime( 3373): Leaving lock profiling enabled
+12-04 15:07:54.693 W/SnapshotHandler( 1797): java.io.FileNotFoundException: /data/user/0/com.google.android.googlequicksearchbox/files/phenotype/shared/com.google.android.libraries.consentverifier#com.google.android.googlequicksearchbox.pb: open failed: ENOENT (No such file or directory)
+12-04 15:07:54.693 W/SnapshotHandler( 1797): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:07:54.957 D/AndroidRuntime( 3373): Calling main entry com.android.commands.monkey.Monkey
+12-04 15:07:54.957 W/Monkey  ( 3373): args: [-p, in.hisaab.app, -c, android.intent.category.LAUNCHER, 1]
+12-04 15:07:54.964 W/Monkey  ( 3373):  arg: "in.hisaab.app"
+12-04 15:07:54.964 W/Monkey  ( 3373): data="in.hisaab.app"
+12-04 15:07:55.209 I/ActivityTaskManager(  523): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=in.hisaab.app/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-04 15:07:55.217 V/WindowManagerShell(  839): Transition requested: android.os.BinderProxy@1c90cc0 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=in.hisaab.app/.MainActivity } baseActivity=ComponentInfo{in.hisaab.app/in.hisaab.app.MainActivity} topActivity=ComponentInfo{in.hisaab.app/in.hisaab.app.MainActivity} origActivity=null realActivity=ComponentInfo{in.hisaab.app/in.hisaab.app.MainActivity} numActivities=1 lastActiveTime=52569 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@fd1df9} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{27dd13e in.hisaab.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-04 15:07:55.492 D/CoreBackPreview(  523): Window{d11ad45 u0 Splash Screen in.hisaab.app}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@459cba1, mPriority=0, mIsAnimationCallback=false}
+12-04 15:07:55.515 V/WindowManager(  523): Sent Transition #6 createdAt=12-04 15:07:55.192 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=in.hisaab.app/.MainActivity } baseActivity=ComponentInfo{in.hisaab.app/in.hisaab.app.MainActivity} topActivity=ComponentInfo{in.hisaab.app/in.hisaab.app.MainActivity} origActivity=null realActivity=ComponentInfo{in.hisaab.app/in.hisaab.app.MainActivity} numActivities=1 lastActiveTime=52569 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{89b5876 Task{cca52af #8 type=standard A=10192:in.hisaab.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{5cce77 in.hisaab.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-04 15:07:55.515 V/WindowManager(  523):     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{89b5876 Task{cca52af #8 type=standard A=10192:in.hisaab.app}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x3966452 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{5765ae4 Task{3466f91 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x8f913d2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-04 15:07:55.632 I/AndroidRuntime( 3373): VM exiting with result code 0.
+12-04 15:07:55.648 I/ActivityManager(  523): Start proc 3435:in.hisaab.app/u0a192 for next-top-activity {in.hisaab.app/in.hisaab.app.MainActivity}
+12-04 15:07:55.784 I/in.hisaab.app( 3435): Using CollectorTypeCC GC.
+12-04 15:07:55.789 W/in.hisaab.app( 3435): Unexpected CPU variant for x86: x86_64.
+12-04 15:07:55.789 W/in.hisaab.app( 3435): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-04 15:07:55.861 W/AiAiAutofill( 1651): java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-04 15:07:55.866 E/in.hisaab.app( 3435): Not starting debugger since process cannot load the jdwp agent.
+12-04 15:07:56.306 D/nativeloader( 3435): Configuring clns-6 for other apk /data/app/~~HHNba05rznE1WtJQ1hIWUA==/in.hisaab.app-ozquPNguyUT2N4za1cTwUw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~HHNba05rznE1WtJQ1hIWUA==/in.hisaab.app-ozquPNguyUT2N4za1cTwUw==/lib/x86_64:/data/app/~~HHNba05rznE1WtJQ1hIWUA==/in.hisaab.app-ozquPNguyUT2N4za1cTwUw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/in.hisaab.app
+12-04 15:07:56.434 V/GraphicsEnvironment( 3435): ANGLE GameManagerService for in.hisaab.app: false
+12-04 15:07:56.434 V/GraphicsEnvironment( 3435): in.hisaab.app is not listed in per-application setting
+12-04 15:07:56.608 W/SoLoader( 3435): Initializing SoLoader: 0
+12-04 15:07:56.616 W/SoLoader( 3435): Recording new base apk path: /data/app/~~HHNba05rznE1WtJQ1hIWUA==/in.hisaab.app-ozquPNguyUT2N4za1cTwUw==/base.apk
+12-04 15:07:56.616 W/SoLoader( 3435): Previously recorded 0 base apk paths.
+12-04 15:07:56.623 I/SoLoader( 3435): Preparing SO source: DirectorySoSource[root = /vendor/lib64 flags = 2]
+12-04 15:07:56.623 I/SoLoader( 3435): Preparing SO source: DirectorySoSource[root = /system/lib64 flags = 2]
+12-04 15:07:56.623 I/SoLoader( 3435): Preparing SO source: DirectApkSoSource[root = [/data/app/~~HHNba05rznE1WtJQ1hIWUA==/in.hisaab.app-ozquPNguyUT2N4za1cTwUw==/base.apk!/lib/x86_64]]
+12-04 15:07:56.655 I/SoLoader( 3435): Preparing SO source: ApplicationSoSource[DirectorySoSource[root = /data/app/~~HHNba05rznE1WtJQ1hIWUA==/in.hisaab.app-ozquPNguyUT2N4za1cTwUw==/lib/x86_64 flags = 0]]
+12-04 15:07:56.656 I/SoLoader( 3435): init finish: 4 SO sources prepared
+12-04 15:07:56.657 W/SoLoader( 3435): SoLoader initialized: 8
+12-04 15:07:56.760 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:07:56.784 I/SdkSandboxManager(  523): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='in.hisaab.app, mAppProcessToken='null'}
+12-04 15:07:56.794 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:07:57.578 D/CoreBackPreview(  523): Window{d8e5fb7 u0 in.hisaab.app/in.hisaab.app.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f9a14fd, mPriority=0, mIsAnimationCallback=false}
+12-04 15:07:57.894 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:07:57.916 E/TaskWorkerFactory( 1779): java.lang.NoSuchMethodException: com.android.devicelockcontroller.provision.worker.DeviceCheckInWorker.<init> [class android.content.Context, class androidx.work.WorkerParameters, interface com.google.common.util.concurrent.ListeningExecutorService]
+12-04 15:07:58.078 I/ExpoModulesCore( 3435): ✅ AppContext was initialized
+12-04 15:07:58.261 I/ExpoModulesCore( 3435): ✅ JSI interop was installed
+12-04 15:07:58.283 W/ExpoModulesV2( 3435): expo.modules.haptics.arguments.NotificationType does not implement io.github.expo.modules.v2.Enumerable. It crosses to JavaScript here, but R8 keeps an enum's entries and its property only when it does, so a release build may fail on it or send its entry names instead
+12-04 15:07:58.292 W/ExpoModulesV2( 3435): expo.modules.haptics.arguments.ImpactStyle does not implement io.github.expo.modules.v2.Enumerable. It crosses to JavaScript here, but R8 keeps an enum's entries and its property only when it does, so a release build may fail on it or send its entry names instead
+12-04 15:07:58.292 W/ExpoModulesV2( 3435): expo.modules.haptics.arguments.HapticType does not implement io.github.expo.modules.v2.Enumerable. It crosses to JavaScript here, but R8 keeps an enum's entries and its property only when it does, so a release build may fail on it or send its entry names instead
+12-04 15:07:58.301 I/ExpoModulesCore( 3435): ✅ Expo Modules v2 installed 4 module(s) on globalThis.expo.modules
+12-04 15:07:58.325 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:07:58.335 I/ExpoModulesCore( 3435): ✅ Constants were exported
+12-04 15:07:58.397 E/PackageManager(  523): java.util.concurrent.TimeoutException: [Optimistic Bind] Didn't bind to resolver in time!
+12-04 15:07:58.421 W/unknown:ViewManagerPropertyUpdater( 3435): Could not find generated setter for class expo.modules.kotlin.views.GroupViewManagerWrapper
+12-04 15:07:58.451 W/unknown:ViewManagerPropertyUpdater( 3435): Could not find generated setter for class expo.modules.kotlin.views.SimpleViewManagerWrapper
+12-04 15:07:58.503 E/GmsCoreLogger( 1431): java.util.concurrent.ExecutionException: java.util.concurrent.TimeoutException
+12-04 15:07:58.503 E/GmsCoreLogger( 1431): Caused by: java.util.concurrent.TimeoutException
+12-04 15:07:59.082 I/ReactNativeJS( 3435): Running "main"
+12-04 15:07:59.160 I/ExpoModulesCore( 3435): ✅ JSI interop was installed
+12-04 15:07:59.258 W/ExpoModulesV2( 3435): expo.modules.sqlite.SQLAction does not implement io.github.expo.modules.v2.Enumerable. It crosses to JavaScript here, but R8 keeps an enum's entries and its property only when it does, so a release build may fail on it or send its entry names instead
+12-04 15:07:59.561 I/ReactNative( 3435): [GESTURE HANDLER] Initialize gesture handler for root view com.facebook.react.runtime.ReactSurfaceView{ad43ecf V.E...... ......ID 0,0-320,640 #1}
+12-04 15:07:59.597 D/BackgroundTaskModule( 3435): registerTaskAsync: hisaab-sync with options {minimumInterval=15.0}
+12-04 15:07:59.598 I/TaskService( 3435): Registered task with name 'hisaab-sync' for app with scoping identifier 'in.hisaab.app'.
+12-04 15:07:59.598 D/BackgroundTaskConsumer( 3435): didRegister: hisaab-sync
+12-04 15:07:59.703 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:07:59.758 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:07:59.761 E/JobScheduler.JobStatus(  523): App in.hisaab.app became active but still in NEVER bucket
+12-04 15:08:00.021 I/ActivityTaskManager(  523): Displayed in.hisaab.app/.MainActivity for user 0: +4s885ms
+12-04 15:08:00.125 I/ReactNativeJNI( 3435): instanceHandle is null, event of type topTransitionProgress will be dropped
+12-04 15:08:00.143 D/CarrierSvcBindHelper( 1057): onPackageAdded: in.hisaab.app
+12-04 15:08:00.162 D/ImsResolver( 1057): maybeAddedImsService, packageName: in.hisaab.app
+12-04 15:08:00.308 D/CarrierSvcBindHelper( 1057): onPackageModified: in.hisaab.app
+12-04 15:08:00.370 I/ImeTracker(  523): in.hisaab.app:b010ba31: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-04 15:08:00.370 I/ImeTracker(  523): in.hisaab.app:b010ba31: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-04 15:08:00.394 I/GoogleInputMethodService( 1491): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=in.hisaab.app fieldId=0 fieldName=null extras=null}, false)
+12-04 15:08:00.399 D/ImsResolver( 1057): maybeAddedImsService, packageName: in.hisaab.app
+12-04 15:08:00.452 W/InputManager-JNI(  523): Input channel object 'd11ad45 Splash Screen in.hisaab.app (client)' was disposed without first being removed with the input manager!
+12-04 15:08:00.703 W/ModernMediaScanner( 1700): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-04 15:08:01.365 I/SafetyLabelChangedBroadcastReceiver(  854): received broadcast packageName: in.hisaab.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-04 15:08:03.043 D/ProfileInstaller( 3435): Installing profile for in.hisaab.app
+12-04 15:08:03.455 W/AiAiAutofill( 1651): java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-04 15:08:04.055 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:04.164 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:04.420 I/AiAiEcho( 1651): AppFetcherImplV2 updateApps package:[in.hisaab.app], userId:[0], reason:[package is added.].
+12-04 15:08:04.420 I/AiAiEcho( 1651): AppFetcherImpl onPackageChanged in.hisaab.app.
+12-04 15:08:04.423 I/AiAiEcho( 1651): AppIndexer Package:[in.hisaab.app] UserProfile:[0] Enabled:[true].
+12-04 15:08:04.425 I/AiAiEcho( 1651): AppFetcherImplV2 updateApps package:[in.hisaab.app], userId:[0], reason:[package is updated.].
+12-04 15:08:04.732 W/FileUtils(  523): android.system.ErrnoException: chmod failed: ENOENT (No such file or directory)
+12-04 15:08:04.813 E/SystemServiceRegistry( 1058): android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:08:05.001 E/HardwareInfoFeatureProviderImpl( 1058): java.lang.NumberFormatException: For input string: "E"
+12-04 15:08:05.128 D/CarrierSvcBindHelper( 1057): onPackageModified: in.hisaab.app
+12-04 15:08:05.133 D/ImsResolver( 1057): maybeAddedImsService, packageName: in.hisaab.app
+12-04 15:08:05.390 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:05.404 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:05.750 E/constellation( 1524): java.io.IOException: AUTHENTICATION_FAILED
+12-04 15:08:05.908 E/PhoneInterfaceManager( 1057): isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:08:05.930 I/NearbyDiscovery( 1431): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:08:05.936 W/in.hisaab.app( 3435): Cleared Reference was only reachable from finalizer (only reported once)
+12-04 15:08:05.944 E/PhoneInterfaceManager( 1057): isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:08:05.956 I/in.hisaab.app( 3435): Background concurrent copying GC freed 654784(21MB) AllocSpace objects, 47(2464KB) LOS objects, 49% free, 8099KB/15MB, paused 29us,8us total 115.296ms
+12-04 15:08:05.991 W/SnapshotHandler( 1797): java.io.FileNotFoundException: /data/user/0/com.google.android.googlequicksearchbox/files/phenotype/shared/com.google.android.libraries.notifications#com.google.android.googlequicksearchbox.pb: open failed: ENOENT (No such file or directory)
+12-04 15:08:05.991 W/SnapshotHandler( 1797): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:06.046 E/dlpn    ( 1431): RuntimeException while executing runnable dlqc{qze@176e90f} with executor MoreExecutors.directExecutor()
+12-04 15:08:06.046 E/dlpn    ( 1431): java.lang.NullPointerException: Attempt to get length of null array
+12-04 15:08:06.069 E/PhenotypeFlagCommitter( 3852): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:08:06.446 W/SemanticLocation( 1431): java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 876588 nanoseconds delay) for dlnx@4534b7c[status=PENDING, info=[function=[bzrs@65f1c05]]]
+12-04 15:08:06.484 W/SnapshotHandler( 1797): java.io.FileNotFoundException: /data/user/0/com.google.android.googlequicksearchbox/files/phenotype/shared/com.google.android.libraries.notifications.platform#com.google.android.googlequicksearchbox.pb: open failed: ENOENT (No such file or directory)
+12-04 15:08:06.484 W/SnapshotHandler( 1797): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:06.956 I/NearbyDiscovery( 1431): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:08:07.153 E/cr_CronetUrlRequestContext( 1797): Exception in upload method
+12-04 15:08:07.234 E/IndexablesProvider( 4179): java.lang.IllegalStateException: We should initialize FormFactorUtils before getting instance.
+12-04 15:08:07.642 W/GCM-GMS ( 1524): Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+12-04 15:08:07.695 W/GCM-GMS ( 1524): Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+12-04 15:08:07.971 I/NearbyDiscovery( 1431): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:08:08.383 W/BugleRcs( 4168): android.content.pm.PackageManager$NameNotFoundException: com.google.android.ims
+12-04 15:08:09.298 I/AiAiEcho( 1651): AppFetcherImpl onPackageChanged in.hisaab.app.
+12-04 15:08:09.299 I/AiAiEcho( 1651): AppIndexer Package:[in.hisaab.app] UserProfile:[0] Enabled:[true].
+12-04 15:08:09.299 I/AiAiEcho( 1651): AppFetcherImplV2 updateApps package:[in.hisaab.app], userId:[0], reason:[package is updated.].
+12-04 15:08:09.664 W/ModernMediaScanner( 1700): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-04 15:08:09.664 W/ModernMediaScanner( 1700): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-04 15:08:09.701 I/AiAiTextClassifier( 1651): java.lang.RuntimeException: Request of 1 packs for text-classifier-annotator failed
+12-04 15:08:10.689 W/WellbeingSettingsProvid( 1499): java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 3 milliseconds, 414585 nanoseconds delay) for lki@9289d47[status=PENDING, info=[inputFuture=[lkh@220c974[status=PENDING, setFuture=[ljp@90f4e9d[status=PENDING, info=[inputFuture=[lki@fe67f12[status=PENDING, info=[inputFuture=[lki@9c7c6e3[status=PENDING, info=[inputFuture=[lld@f3b08e0[status=PENDING, info=[futures=[lki@6173799[status=PENDING, info=[inputFuture=[lki@4297a5e[status=PENDING, info=[inputFuture=[lmb@ba5ee3f[status=PENDING, info=[delegate=[lng@7f7d30c[status=PENDING, setFuture=[lki@e1ab455[status=PENDING, info=[inputFuture=[lkh@30ede6a[status=PENDING, info=[inputFuture=[lmb@5152f5b[status=PENDING, info=[delegate=[lng@9d513f8[status=PENDING, setFuture=[lkh@59f40d1[status=PENDING, info=[function=[propagating=[cac@d347736]]]]]]]]]], function=[propagating=[bwd@56d6637]]]]], function=[propagating=[bwc@402c904]]]]]]]]]], function=[propagating=[bvr@a4377a4]]]]], function=[propagating=[cur@a06190d]]]]]]]], function=[propagating=[dce@f8f37b3]]]]], function=[propagating=[bvq@d48d0c2]]]]], exceptionType=[class java.lang.Throwable], fallback=[propagating=[bwc@2619ce9]]]]]]], function=[propagating=[bvq@fa82ed3]]]]
+12-04 15:08:11.151 I/BlockstoreStorage( 1524): Clearing Blockstore Data for package in.hisaab.app [CONTEXT service_id=258 ]
+12-04 15:08:11.310 D/BoundBrokerSvc( 1431): onBind: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-04 15:08:11.313 D/BoundBrokerSvc( 1431): Loading bound service for intent: Intent { act=com.google.android.gms.nearby.exposurenotification.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-04 15:08:11.412 W/PhenotypeRegOp( 1524): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:08:11.538 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:11.973 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:12.067 W/GLSUser ( 1431): [AppCertManager] Exception while requesting key: 
+12-04 15:08:12.067 W/GLSUser ( 1431): java.io.IOException: Invalid device key response.
+12-04 15:08:12.287 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:12.311 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:12.835 I/SemanticLocation( 1431): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:08:12.835 I/SemanticLocation( 1431): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:13.011 I/SemanticLocation( 1431): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:08:13.011 I/SemanticLocation( 1431): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:13.154 E/enyj    ( 1524): java.lang.RuntimeException: ManagedChannel allocation site
+12-04 15:08:13.154 E/enyj    ( 1524): java.lang.RuntimeException: ManagedChannel allocation site
+12-04 15:08:13.278 I/SemanticLocation( 1431): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:08:13.278 I/SemanticLocation( 1431): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:13.350 W/PeoplePU( 1524): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-04 15:08:13.350 W/PeoplePU( 1524): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-04 15:08:13.350 W/PeoplePU( 1524): 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:08:13.350 W/PeoplePU( 1524): 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:08:13.350 W/PeoplePU( 1524): 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:08:13.350 W/PeoplePU( 1524): Caused by: android.os.RemoteException: Remote stack trace:
+12-04 15:08:13.353 W/PeoplePU( 1524): android.content.pm.PackageManager$NameNotFoundException: ComponentInfo{com.google.android.gms/com.google.android.gms.people.sync.focus.ContactsSyncAdapterService}
+12-04 15:08:13.964 E/PhenotypeFlagCommitter( 1524): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:08:14.409 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:14.517 I/SemanticLocation( 1431): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:08:14.517 I/SemanticLocation( 1431): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:14.560 I/SemanticLocation( 1431): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:08:14.560 I/SemanticLocation( 1431): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:14.603 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:15.534 E/PhenotypeFlagCommitter( 1524): java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:08:16.326 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:16.350 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:17.026 E/RecoverySnapshotStorage(  523): java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-04 15:08:17.026 E/RecoverySnapshotStorage(  523): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:17.448 E/RecoverySnapshotStorage(  523): java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-04 15:08:17.448 E/RecoverySnapshotStorage(  523): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:17.495 W/RecoverableKeyStoreGms( 1524): [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-04 15:08:17.495 W/RecoverableKeyStoreGms( 1524): android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-04 15:08:17.495 W/RecoverableKeyStoreGms( 1524): 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-04 15:08:17.495 W/RecoverableKeyStoreGms( 1524): Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-04 15:08:17.495 W/RecoverableKeyStoreGms( 1524): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-04 15:08:17.495 W/RecoverableKeyStoreGms( 1524): 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:08:17.495 W/RecoverableKeyStoreGms( 1524): 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:08:17.495 W/RecoverableKeyStoreGms( 1524): 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:08:17.696 W/NetworkScheduler( 1431): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-04 15:08:17.929 E/enyj    ( 1431): java.lang.RuntimeException: ManagedChannel allocation site
+12-04 15:08:17.958 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:18.235 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController
+12-04 15:08:18.235 W/SliceDataConverter( 1058): Caused by: java.lang.NoSuchMethodException: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.<init> [class android.content.Context, class java.lang.String]
+12-04 15:08:18.258 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.credentials.CredentialManagerPreferenceController
+12-04 15:08:18.258 W/SliceDataConverter( 1058): Caused by: java.lang.reflect.InvocationTargetException
+12-04 15:08:18.258 W/SliceDataConverter( 1058): Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1058_4,5,main] that has not called Looper.prepare()
+12-04 15:08:18.261 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-04 15:08:18.261 W/SliceDataConverter( 1058): Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-04 15:08:18.261 W/SliceDataConverter( 1058): Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-04 15:08:18.267 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:18.298 E/SystemServiceRegistry( 1058): android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:08:18.315 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-04 15:08:18.315 W/SliceDataConverter( 1058): Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-04 15:08:18.323 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:08:18.323 W/SliceDataConverter( 1058): Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:08:18.323 W/SliceDataConverter( 1058): Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:08:18.325 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.accessibility.VibrationMainSwitchPreferenceController
+12-04 15:08:18.325 W/SliceDataConverter( 1058): Caused by: java.lang.reflect.InvocationTargetException
+12-04 15:08:18.325 W/SliceDataConverter( 1058): Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1058_4,5,main] that has not called Looper.prepare()
+12-04 15:08:18.326 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.NetworkProviderSimsCategoryController
+12-04 15:08:18.326 W/SliceDataConverter( 1058): Caused by: java.lang.NoSuchMethodException: com.android.settings.network.NetworkProviderSimsCategoryController.<init> [class android.content.Context, class java.lang.String]
+12-04 15:08:18.329 E/HardwareInfoFeatureProviderImpl( 1058): java.lang.NumberFormatException: For input string: "E"
+12-04 15:08:18.386 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:08:18.386 W/SliceDataConverter( 1058): Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:08:18.386 W/SliceDataConverter( 1058): Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:08:18.398 W/SliceDataConverter( 1058): java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-04 15:08:18.398 W/SliceDataConverter( 1058): Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-04 15:08:18.883 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:18.941 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:19.500 E/RecoverySnapshotStorage(  523): java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-04 15:08:19.500 E/RecoverySnapshotStorage(  523): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:08:19.504 W/RecoverableKeyStoreGms( 1524): [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-04 15:08:19.504 W/RecoverableKeyStoreGms( 1524): android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-04 15:08:19.504 W/RecoverableKeyStoreGms( 1524): 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-04 15:08:19.504 W/RecoverableKeyStoreGms( 1524): Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-04 15:08:19.504 W/RecoverableKeyStoreGms( 1524): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-04 15:08:19.504 W/RecoverableKeyStoreGms( 1524): 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:08:19.504 W/RecoverableKeyStoreGms( 1524): 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:08:19.504 W/RecoverableKeyStoreGms( 1524): 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:08:19.660 W/NetworkScheduler( 1431): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-04 15:08:20.117 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:20.141 W/ModernMediaScanner( 1700): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-04 15:08:20.215 W/MediaProvider( 1700): java.io.IOException: Failed to update quota type for /storage/emulated/0/Android
+12-04 15:08:20.217 W/MediaProvider( 1700): java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media
+12-04 15:08:20.255 W/Conscrypt( 1524): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:22.292 W/AsyncOperation( 1431): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-04 15:08:22.310 E/MendelPackageState( 1723): java.util.concurrent.ExecutionException: java.io.IOException: file:///data/user/0/com.google.android.googlequicksearchbox/files/phenotype/com.google.android.libraries.search.googleapp.device%23com.google.android.googlequicksearchbox.tmp could not be renamed to file:///data/user/0/com.google.android.googlequicksearchbox/files/phenotype/com.google.android.libraries.search.googleapp.device%23com.google.android.googlequicksearchbox
+12-04 15:08:22.310 E/MendelPackageState( 1723): Caused by: java.io.IOException: file:///data/user/0/com.google.android.googlequicksearchbox/files/phenotype/com.google.android.libraries.search.googleapp.device%23com.google.android.googlequicksearchbox.tmp could not be renamed to file:///data/user/0/com.google.android.googlequicksearchbox/files/phenotype/com.google.android.libraries.search.googleapp.device%23com.google.android.googlequicksearchbox
+12-04 15:08:22.324 W/AsyncOperation( 1431): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-04 15:08:22.469 E/cr_CronetUrlRequestContext( 1797): Exception in upload method
+12-04 15:08:22.566 W/AsyncOperation( 1431): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-04 15:08:22.648 W/AsyncOperation( 1431): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-04 15:08:22.702 W/AsyncOperation( 1431): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-04 15:08:22.743 W/AsyncOperation( 1431): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-04 15:08:22.747 W/AsyncOperation( 1431): OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-04 15:08:22.852 W/RcsClientLib( 4168): java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:08:22.852 W/RcsClientLib( 4168): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:08:22.852 W/RcsClientLib( 4168): 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:08:22.852 W/RcsClientLib( 4168): 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:08:22.852 W/RcsClientLib( 4168): 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:08:22.852 W/RcsClientLib( 4168): 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:08:22.868 W/RcsClientLib( 4168): java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:08:22.868 W/RcsClientLib( 4168): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:08:22.868 W/RcsClientLib( 4168): 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:08:22.868 W/RcsClientLib( 4168): 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:08:22.868 W/RcsClientLib( 4168): 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:08:22.868 W/RcsClientLib( 4168): 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:08:22.870 W/RcsClientLib( 4168): java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:08:22.870 W/RcsClientLib( 4168): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:08:22.870 W/RcsClientLib( 4168): 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:08:22.870 W/RcsClientLib( 4168): 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:08:22.870 W/RcsClientLib( 4168): 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:08:22.870 W/RcsClientLib( 4168): 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:08:22.874 W/RcsClientLib( 4168): java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:08:22.874 W/RcsClientLib( 4168): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:08:22.874 W/RcsClientLib( 4168): 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:08:22.874 W/RcsClientLib( 4168): 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:08:22.874 W/RcsClientLib( 4168): 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:08:22.874 W/RcsClientLib( 4168): 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:08:23.292 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:23.324 W/Conscrypt( 1431): Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:08:23.381 E/BugleRcsEngine( 4585): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@235508
+12-04 15:08:25.953 E/bwel    ( 1431): java.util.concurrent.TimeoutException: Timed out waiting for Task
