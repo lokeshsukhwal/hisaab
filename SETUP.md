@@ -43,14 +43,14 @@ Background sync runs about every 15 minutes, even when the app is closed. Pull d
 
 ## 3. Turn on sign-in and encrypted backup (one-time, ~3 minutes)
 
-The app is already connected to the Supabase project `acuvzgxyeelzmzysbpbr`. Three dashboard steps switch everything on:
+The app is connected to the Supabase project `acuvzgxyeelzmzysbpbr`, and it's already set up:
 
-1. **Create the backup table.** Open **SQL Editor**, paste all of `supabase/migrations/001_backups.sql` and click **Run**. The table only accepts encrypted data, and each user can reach only their own row.
-2. **Send a 6-digit code by email.** Go to **Authentication → Emails → Templates → Magic link**. Replace the body with:
-   `<h2>Your Hisaab code</h2><p>Enter this code in the app: <b>{{ .Token }}</b></p>`
-3. **Allow the app's deep link.** Under **Authentication → URL Configuration → Redirect URLs**, add `hisaab://**`.
+- ✅ The encrypted-backup table has been created, with row-level security (`supabase/migrations/001_backups.sql`).
+- ✅ `hisaab://**` has been added to **Authentication → URL Configuration → Redirect URLs**, so the sign-in link in the email opens the app.
 
-Email sign-in now works. For **Google / GitHub / Apple**, enable each one under **Authentication → Providers**:
+**Before real users sign up**, add your own email sender under **Authentication → Emails → SMTP Settings**. Resend, Brevo or Amazon SES all have free tiers. Supabase's built-in sender is only for testing: it sends very few emails per hour and may only deliver to your own team's addresses. Custom SMTP also lets you edit the email (for example to add a 6-digit code with `{{ .Token }}`).
+
+Email sign-in (tap the link in the email on the same phone) works now. For **Google / GitHub / Apple**, enable each one under **Authentication → Providers**:
 - **Google:** create an OAuth client at console.cloud.google.com.
 - **GitHub:** create an OAuth App at github.com → Settings → Developer settings.
 - **Apple:** needs a paid Apple Developer account.

@@ -5,7 +5,7 @@ import Animated, { FadeInRight } from 'react-native-reanimated';
 
 import { useLedger } from '@/data/LedgerContext';
 import { BrandMark } from '@/ui/BrandMark';
-import { Button, Ionicons, Row, Screen, T, haptic } from '@/ui/kit';
+import { Button, Card, Ionicons, Row, Screen, T, haptic } from '@/ui/kit';
 import { font, radius, useTheme } from '@/ui/theme';
 
 export default function LoginEmail() {
@@ -38,19 +38,25 @@ export default function LoginEmail() {
         <BrandMark size={56} />
         <T v="h2" center>{step === 'email' ? 'Sign in with email' : 'Check your inbox'}</T>
         <T v="sub" center style={{ maxWidth: 320 }}>
-          {step === 'email' ? 'No password needed. We\'ll email you a one-time code.' : `We sent a code to ${email.trim()}. Enter it below — or just tap the sign-in link in that email on this phone.`}
+          {step === 'email' ? 'No password needed. We\'ll email you a secure sign-in link.' : `We sent a sign-in link to ${email.trim()}. Open that email on this phone and tap “Sign in” — Hisaab opens and finishes by itself.`}
         </T>
       </View>
       {step === 'email' ? (
         <Animated.View entering={FadeInRight} style={{ gap: 14 }}>
           <TextInput value={email} onChangeText={setEmail} placeholder="you@example.com" placeholderTextColor={c.faint} keyboardType="email-address" autoCapitalize="none" autoComplete="email" autoFocus style={input} />
-          <Button title="Send code" icon="mail" disabled={!valid} loading={busy} onPress={send} />
+          <Button title="Email me a sign-in link" icon="mail" disabled={!valid} loading={busy} onPress={send} />
         </Animated.View>
       ) : (
         <Animated.View entering={FadeInRight} style={{ gap: 14 }}>
+          <Card style={{ gap: 6, alignItems: 'center' }}>
+            <Ionicons name="mail-open" size={30} color={c.brand} />
+            <T v="bodyB" center>Waiting for you to tap the link…</T>
+            <T v="caption" center>Can't find it? Check Spam or Promotions. The link works once and expires in an hour.</T>
+          </Card>
+          <T v="caption" center>Got a 6-digit code instead? Enter it here:</T>
           <TextInput value={code} onChangeText={(v) => setCode(v.replace(/\D/g, '').slice(0, 8))} placeholder="Code from the email" placeholderTextColor={c.faint} keyboardType="number-pad" autoComplete="one-time-code" textContentType="oneTimeCode" autoFocus style={[input, { fontSize: 26, letterSpacing: 6, textAlign: 'center' }]} />
           <Button title="Verify & continue" icon="checkmark-circle" disabled={code.length < 6} loading={busy} onPress={verify} />
-          <Button title="Send a new code" kind="ghost" onPress={send} disabled={busy} />
+          <Button title="Send a new link" kind="ghost" onPress={send} disabled={busy} />
         </Animated.View>
       )}
       {!!err && <T v="small" color={c.expense} center>{err}</T>}
