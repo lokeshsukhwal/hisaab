@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <!-- Reads ONLY payment notifications from a fixed list of UPI / bank apps. -->
+    <service
+      android:name="expo.modules.paymentnotifications.HisaabNotificationListener"
+      android:label="Hisaab payment tracking"
+      android:exported="true"
+      android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+      <intent-filter>
+        <action android:name="android.service.notification.NotificationListenerService" />
+      </intent-filter>
+    </service>
+  </application>
+</manifest>

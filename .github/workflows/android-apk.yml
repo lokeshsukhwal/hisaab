@@ -1,0 +1,106 @@
+# Builds an installable Android APK on GitHub's servers — no Android Studio needed.
+# Run it from the repo's Actions tab ("Run workflow"), then download the APK from the run's Artifacts.
+name: Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['v*']
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Show Android SDK (preinstalled on GitHub runners)
+        run: echo "ANDROID_HOME=$ANDROID_HOME" && ls "$ANDROID_HOME"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Test the SMS / notification engine
+        run: npm test
+
+      - name: Generate the native Android project
+        run: npx expo prebuild --platform android --no-install
+        env:
+          # optional: add these in Settings → Secrets → Actions to enable sign-in
+          EXPO_PUBLIC_SUPABASE_URL: ${{ secrets.EXPO_PUBLIC_SUPABASE_URL }}
+          EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_ANON_KEY }}
+
+      - name: Build release APK
+        working-directory: android
+        run: ./gradlew assembleRelease --no-daemon
+        env:
+          EXPO_PUBLIC_SUPABASE_URL: ${{ secrets.EXPO_PUBLIC_SUPABASE_URL }}
+          EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_ANON_KEY }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hisaab-apk
+          path: android/app/build/outputs/apk/release/app-release.apk
+
+  smoke-test:
+    # Installs the APK on an Android emulator, opens it, and saves the device log
+    # to the "ci-logs" branch so crashes can be diagnosed without a phone.
+    needs: apk
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Enable KVM for the emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: hisaab-apk
+          path: apk
+
+      - name: Run on emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          script: |
+            adb install -r apk/app-release.apk
+            adb logcat -G 16M
+            adb logcat -b all -c
+            adb shell monkey -p in.hisaab.app -c android.intent.category.LAUNCHER 1
+            sleep 30
+            adb shell pidof in.hisaab.app > app-pid.txt || echo "NOT RUNNING" > app-pid.txt
+            adb exec-out screencap -p > screen.png
+            adb logcat -b crash -d -v time > crash.txt
+            adb logcat -d -v time > logcat-full.txt
+            adb shell dumpsys activity activities | grep -E "mResumedActivity|topResumedActivity" > top-activity.txt || true
+            grep -E "AndroidRuntime|FATAL|ReactNativeJS|ReactNative|Hermes|expo|Expo|hisaab|SoLoader|UnsatisfiedLink|Exception" logcat-full.txt > logcat-app.txt || true
+
+      - name: Publish logs to the ci-logs branch
+        if: always()
+        run: |
+          mkdir -p out && cp -f app-pid.txt crash.txt top-activity.txt logcat-app.txt screen.png out/ 2>/dev/null || true
+          tail -n 4000 logcat-full.txt > out/logcat-tail.txt 2>/dev/null || true
+          cd out
+          git init -q
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -q -m "logs for ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" HEAD:ci-logs
